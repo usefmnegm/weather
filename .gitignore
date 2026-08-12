@@ -1,0 +1,10 @@
+# Local development & env files
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+
+# Local API Keys or Scratch files
+js/config.local.js
+.env
+.env.local
